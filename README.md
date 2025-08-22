@@ -1,2 +1,2 @@
 # Hangman-Game
-Hangman-Game
+This is a classic Hangman game built with Python and Tkinter. The player tries to guess a hidden English word or phrase by selecting letters. Each incorrect guess draws a part of the hangman figure. The game ends when the player either guesses the word or reaches the maximum number of mistakes. The interface features a large, easy-to-use on-screen keyboard and clear visual feedback.
